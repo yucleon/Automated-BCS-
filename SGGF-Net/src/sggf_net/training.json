@@ -1,0 +1,9 @@
+{
+  "epochs": 60,
+  "batch_size": 32,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "seed": 42,
+  "workers": 0,
+  "imagenet_pretrained": true
+}

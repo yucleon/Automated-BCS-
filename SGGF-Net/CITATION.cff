@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: Cite this repository when using the SGGF-Net implementation.
+title: "SGGF-Net: Segmentation-Guided Geometric–Visual Fusion for Dairy Goat Body Condition Scoring"
+version: 0.1.0
+license: AGPL-3.0-only
+authors:
+  - family-names: Zhang
+    given-names: Yongliang
+  - family-names: Wang
+    given-names: Keyuan
+  - family-names: Yang
+    given-names: Yue
+  - family-names: Geng
+    given-names: Nan

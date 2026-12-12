@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sggf-net"
+version = "0.1.0"
+description = "Segmentation-guided geometric and visual fusion for dairy goat body condition scoring"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = [
+    "numpy>=1.26,<3",
+    "opencv-python>=4.8,<5",
+    "Pillow>=10",
+    "scipy>=1.11,<2",
+    "torch>=2.5,<3",
+    "torchvision>=0.20,<1",
+]
+
+[project.optional-dependencies]
+segmentation = ["ultralytics>=8.3.167,<9", "PyYAML>=6,<7"]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+sggf-net = "sggf_net.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sggf_net = ["training.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
